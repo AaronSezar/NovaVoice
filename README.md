@@ -7,7 +7,7 @@
   <img alt="Output WAV" src="https://img.shields.io/badge/Output-WAV-00868D?style=for-the-badge" />
   <img alt="HTTPS GET" src="https://img.shields.io/badge/HTTPS-GET-30363d?style=for-the-badge" />
   <br /><br />
-  <img src="assets/nova-interface.png" alt="Nova's original voice waveform interface" width="100%" />
+  <img src="assets/nova-interface.png" alt="Nova Voice API banner" width="100%" />
 </div>
 
 ## About
